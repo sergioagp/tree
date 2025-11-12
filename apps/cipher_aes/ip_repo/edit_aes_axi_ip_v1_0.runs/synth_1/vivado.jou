@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Jul 18 14:55:12 2024
+# Process ID: 377633
+# Current directory: /home/spereira/Projects/tree/apps/cipher_aes/ip_repo/edit_aes_axi_ip_v1_0.runs/synth_1
+# Command line: vivado -log aes_axi_ip_v1_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source aes_axi_ip_v1_0.tcl
+# Log file: /home/spereira/Projects/tree/apps/cipher_aes/ip_repo/edit_aes_axi_ip_v1_0.runs/synth_1/aes_axi_ip_v1_0.vds
+# Journal file: /home/spereira/Projects/tree/apps/cipher_aes/ip_repo/edit_aes_axi_ip_v1_0.runs/synth_1/vivado.jou
+# Running On: yoga, OS: Linux, CPU Frequency: 669.874 MHz, CPU Physical cores: 12, Host memory: 16474 MB
+#-----------------------------------------------------------
+source aes_axi_ip_v1_0.tcl -notrace

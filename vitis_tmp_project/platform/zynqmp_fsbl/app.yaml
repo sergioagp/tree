@@ -1,0 +1,3 @@
+domain_path: /home/spereira/Projects/tree/vitis_tmp_project/platform/zynqmp_fsbl/zynqmp_fsbl_bsp
+app_src_dir: /home/spereira/Projects/tools/Xilinx/Vitis/2023.2/data/embeddedsw/lib/sw_apps/zynqmp_fsbl
+template: zynqmp_fsbl

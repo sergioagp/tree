@@ -1,0 +1,355 @@
+
+*** Running vivado
+    with args -log aes_axi_ip_v1_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source aes_axi_ip_v1_0.tcl
+
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Sourcing tcl script '/home/spereira/.Xilinx/Vivado/Vivado_init.tcl'
+source aes_axi_ip_v1_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/spereira/Projects/tools/Xilinx/Vivado/2023.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /home/spereira/Projects/tree/apps/cipher_aes/ip_repo/edit_aes_axi_ip_v1_0.srcs/utils_1/imports/synth_1/aes_axi_ip_v1_0.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/spereira/Projects/tree/apps/cipher_aes/ip_repo/edit_aes_axi_ip_v1_0.srcs/utils_1/imports/synth_1/aes_axi_ip_v1_0.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top aes_axi_ip_v1_0 -part xczu7ev-ffvc1156-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 377687
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1719.121 ; gain = 409.684 ; free physical = 1289 ; free virtual = 8585
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'clk', assumed default net type 'wire' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0_S00_AXI.v:260]
+INFO: [Synth 8-11241] undeclared symbol 'reset_n', assumed default net type 'wire' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0_S00_AXI.v:261]
+INFO: [Synth 8-6157] synthesizing module 'aes_axi_ip_v1_0' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0.v:4]
+INFO: [Synth 8-6157] synthesizing module 'aes_axi_ip_v1_0_S00_AXI' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0_S00_AXI.v:4]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'aes_core' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_core.v:42]
+INFO: [Synth 8-6157] synthesizing module 'aes_encipher_block' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_encipher_block.v:43]
+INFO: [Synth 8-226] default block is never used [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_encipher_block.v:423]
+INFO: [Synth 8-6155] done synthesizing module 'aes_encipher_block' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_encipher_block.v:43]
+INFO: [Synth 8-6157] synthesizing module 'aes_decipher_block' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_decipher_block.v:43]
+INFO: [Synth 8-6157] synthesizing module 'aes_inv_sbox' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_inv_sbox.v:40]
+INFO: [Synth 8-6155] done synthesizing module 'aes_inv_sbox' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_inv_sbox.v:40]
+INFO: [Synth 8-226] default block is never used [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_decipher_block.v:463]
+INFO: [Synth 8-6155] done synthesizing module 'aes_decipher_block' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_decipher_block.v:43]
+INFO: [Synth 8-6157] synthesizing module 'aes_key_mem' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_key_mem.v:41]
+INFO: [Synth 8-226] default block is never used [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_key_mem.v:236]
+INFO: [Synth 8-6155] done synthesizing module 'aes_key_mem' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_key_mem.v:41]
+INFO: [Synth 8-6157] synthesizing module 'aes_sbox' [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_sbox.v:42]
+INFO: [Synth 8-6155] done synthesizing module 'aes_sbox' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_sbox.v:42]
+INFO: [Synth 8-6155] done synthesizing module 'aes_core' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_core.v:42]
+INFO: [Synth 8-6155] done synthesizing module 'aes_axi_ip_v1_0_S00_AXI' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'aes_axi_ip_v1_0' (0#1) [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0.v:4]
+WARNING: [Synth 8-3848] Net clk in module/entity aes_axi_ip_v1_0_S00_AXI does not have driver. [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0_S00_AXI.v:260]
+WARNING: [Synth 8-3848] Net reset_n in module/entity aes_axi_ip_v1_0_S00_AXI does not have driver. [/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/hdl/aes_axi_ip_v1_0_S00_AXI.v:261]
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1816.090 ; gain = 506.652 ; free physical = 1174 ; free virtual = 8451
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1833.902 ; gain = 524.465 ; free physical = 1172 ; free virtual = 8449
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1850.812 ; gain = 541.375 ; free physical = 1171 ; free virtual = 8448
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'enc_ctrl_reg_reg' in module 'aes_encipher_block'
+INFO: [Synth 8-802] inferred FSM for state register 'dec_ctrl_reg_reg' in module 'aes_decipher_block'
+INFO: [Synth 8-802] inferred FSM for state register 'key_mem_ctrl_reg_reg' in module 'aes_key_mem'
+INFO: [Synth 8-802] inferred FSM for state register 'aes_core_ctrl_reg_reg' in module 'aes_core'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+               CTRL_IDLE |                               00 |                               00
+               CTRL_INIT |                               01 |                               01
+               CTRL_SBOX |                               10 |                               10
+               CTRL_MAIN |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'enc_ctrl_reg_reg' using encoding 'sequential' in module 'aes_encipher_block'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+               CTRL_IDLE |                               00 |                               00
+               CTRL_INIT |                               01 |                               01
+               CTRL_SBOX |                               10 |                               10
+               CTRL_MAIN |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'dec_ctrl_reg_reg' using encoding 'sequential' in module 'aes_decipher_block'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+               CTRL_IDLE |                             0001 |                              000
+               CTRL_INIT |                             0010 |                              001
+           CTRL_GENERATE |                             0100 |                              010
+               CTRL_DONE |                             1000 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'key_mem_ctrl_reg_reg' using encoding 'one-hot' in module 'aes_key_mem'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+               CTRL_IDLE |                               00 |                               00
+               CTRL_INIT |                               01 |                               01
+               CTRL_NEXT |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'aes_core_ctrl_reg_reg' using encoding 'sequential' in module 'aes_core'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1858.820 ; gain = 549.383 ; free physical = 1131 ; free virtual = 8409
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    4 Bit       Adders := 3     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input    128 Bit         XORs := 5     
+	   2 Input     32 Bit         XORs := 14    
+	   3 Input     32 Bit         XORs := 2     
+	   4 Input     32 Bit         XORs := 1     
+	   2 Input      8 Bit         XORs := 91    
+	   4 Input      8 Bit         XORs := 12    
+	   5 Input      8 Bit         XORs := 4     
+	   8 Input      8 Bit         XORs := 8     
+	   9 Input      8 Bit         XORs := 8     
++---Registers : 
+	              128 Bit    Registers := 18    
+	               32 Bit    Registers := 9     
+	                8 Bit    Registers := 15    
+	                4 Bit    Registers := 3     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 17    
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 12    
+	   4 Input   32 Bit        Muxes := 2     
+	   5 Input   32 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 5     
+	  23 Input   32 Bit        Muxes := 1     
+	   3 Input    8 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 8     
+	   3 Input    4 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	   4 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 12    
+	   4 Input    2 Bit        Muxes := 2     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 41    
+	   4 Input    1 Bit        Muxes := 14    
+	   8 Input    1 Bit        Muxes := 8     
+	   3 Input    1 Bit        Muxes := 6     
+	  14 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module aes_axi_ip_v1_0_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-3332] Sequential element (aes_axi_ip_v1_0_S00_AXI_inst/core/enc_block/FSM_sequential_enc_ctrl_reg_reg[1]) is unused and will be removed from module aes_axi_ip_v1_0.
+WARNING: [Synth 8-3332] Sequential element (aes_axi_ip_v1_0_S00_AXI_inst/core/enc_block/FSM_sequential_enc_ctrl_reg_reg[0]) is unused and will be removed from module aes_axi_ip_v1_0.
+WARNING: [Synth 8-3332] Sequential element (aes_axi_ip_v1_0_S00_AXI_inst/core/dec_block/FSM_sequential_dec_ctrl_reg_reg[1]) is unused and will be removed from module aes_axi_ip_v1_0.
+WARNING: [Synth 8-3332] Sequential element (aes_axi_ip_v1_0_S00_AXI_inst/core/dec_block/FSM_sequential_dec_ctrl_reg_reg[0]) is unused and will be removed from module aes_axi_ip_v1_0.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_key_mem_ctrl_reg_reg[3]) is unused and will be removed from module aes_key_mem.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_key_mem_ctrl_reg_reg[2]) is unused and will be removed from module aes_key_mem.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_key_mem_ctrl_reg_reg[1]) is unused and will be removed from module aes_key_mem.
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_key_mem_ctrl_reg_reg[0]) is unused and will be removed from module aes_key_mem.
+WARNING: [Synth 8-3332] Sequential element (aes_axi_ip_v1_0_S00_AXI_inst/core/FSM_sequential_aes_core_ctrl_reg_reg[1]) is unused and will be removed from module aes_axi_ip_v1_0.
+WARNING: [Synth 8-3332] Sequential element (aes_axi_ip_v1_0_S00_AXI_inst/core/FSM_sequential_aes_core_ctrl_reg_reg[0]) is unused and will be removed from module aes_axi_ip_v1_0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 387 ; free virtual = 7542
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------+----------------+---------------+----------------+
+|Module Name  | RTL Object     | Depth x Width | Implemented As | 
++-------------+----------------+---------------+----------------+
+|aes_inv_sbox | inv_sbox       | 256x8         | LUT            | 
+|aes_inv_sbox | inv_sbox       | 256x8         | LUT            | 
+|aes_inv_sbox | inv_sbox       | 256x8         | LUT            | 
+|aes_inv_sbox | inv_sbox       | 256x8         | LUT            | 
+|aes_sbox     | sbox           | 256x8         | LUT            | 
+|aes_sbox     | sbox           | 256x8         | LUT            | 
+|aes_sbox     | sbox           | 256x8         | LUT            | 
+|aes_sbox     | sbox           | 256x8         | LUT            | 
+|aes_inv_sbox | inv_sbox       | 256x8         | LUT            | 
+|aes_inv_sbox | inv_sbox       | 256x8         | LUT            | 
+|aes_inv_sbox | inv_sbox       | 256x8         | LUT            | 
+|aes_core     | sbox_inst/sbox | 256x8         | LUT            | 
+|aes_core     | sbox_inst/sbox | 256x8         | LUT            | 
+|aes_core     | sbox_inst/sbox | 256x8         | LUT            | 
+|aes_core     | sbox_inst/sbox | 256x8         | LUT            | 
++-------------+----------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 387 ; free virtual = 7542
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 387 ; free virtual = 7542
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |BUFG  |     1|
+|2     |LUT1  |     1|
+|3     |LUT2  |     6|
+|4     |LUT3  |     7|
+|5     |LUT4  |    22|
+|6     |LUT5  |    20|
+|7     |LUT6  |    55|
+|8     |MUXF7 |     8|
+|9     |FDRE  |   130|
+|10    |FDSE  |     1|
+|11    |IBUF  |    55|
+|12    |OBUF  |    41|
++------+------+------+
+
+Report Instance Areas: 
++------+-------------------------------+------------------------+------+
+|      |Instance                       |Module                  |Cells |
++------+-------------------------------+------------------------+------+
+|1     |top                            |                        |   347|
+|2     |  aes_axi_ip_v1_0_S00_AXI_inst |aes_axi_ip_v1_0_S00_AXI |   250|
++------+-------------------------------+------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 25 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.703 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2710.711 ; gain = 1401.266 ; free physical = 414 ; free virtual = 7553
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2710.711 ; gain = 0.000 ; free physical = 646 ; free virtual = 7782
+INFO: [Netlist 29-17] Analyzing 64 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2766.730 ; gain = 0.000 ; free physical = 649 ; free virtual = 7765
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 56 instances were transformed.
+  BUFG => BUFGCE: 1 instance 
+  IBUF => IBUF (IBUFCTRL, INBUF): 55 instances
+
+Synth Design complete | Checksum: 4165b7ae
+INFO: [Common 17-83] Releasing license: Synthesis
+49 Infos, 25 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:13 . Memory (MB): peak = 2766.766 ; gain = 1464.266 ; free physical = 649 ; free virtual = 7765
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2485.428; main = 2195.301; forked = 417.069
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3705.211; main = 2766.734; forked = 994.504
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2790.742 ; gain = 0.000 ; free physical = 649 ; free virtual = 7765
+INFO: [Common 17-1381] The checkpoint '/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/edit_aes_axi_ip_v1_0.runs/synth_1/aes_axi_ip_v1_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file aes_axi_ip_v1_0_utilization_synth.rpt -pb aes_axi_ip_v1_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Jul 18 14:55:31 2024...

@@ -1,0 +1,13 @@
+0.7
+2020.2
+Oct 13 2023
+20:21:30
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_core.v,1721139455,verilog,,/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_decipher_block.v,,aes_core,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_decipher_block.v,1721139455,verilog,,/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_encipher_block.v,,aes_decipher_block,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_encipher_block.v,1721139455,verilog,,/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_inv_sbox.v,,aes_encipher_block,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_inv_sbox.v,1721139455,verilog,,/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_key_mem.v,,aes_inv_sbox,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_key_mem.v,1721139455,verilog,,/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_sbox.v,,aes_key_mem,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/aes_sbox.v,1721139455,verilog,,/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/tb_aes_core.v,,aes_sbox,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/aes_axi_ip_1_0/src/tb_aes_core.v,1721139455,verilog,,,,tb_aes_core,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/ip_repo/edit_aes_axi_ip_v1_0.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+/home/spereira/Projects/tree/apps/cipher_aes/src/axi_tb.v,1721314150,verilog,,,,testbench,,,,,,,,

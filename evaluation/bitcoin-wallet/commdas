@@ -1,0 +1,31 @@
+sudo ./wallet 1 1234
+
+
+real	0m0.142s
+user	0m0.008s
+sys	0m0.130s
+
+time sudo ./wallet 3 1234 -a silly dress false maple marble cross below say chef oblige nice balance
+
+real	0m0.225s
+user	0m0.020s
+sys	0m0.177s
+
+
+time sudo ./wallet 4 1234
+
+real	0m0.157s
+user	0m0.009s
+sys	0m0.131s
+
+time sudo ./wallet 5 1234 -a 1
+
+real	0m0.928s
+user	0m0.056s
+sys	0m0.868s
+
+time sudo ./wallet 6 1234 -a 1
+
+real	0m0.218s
+user	0m0.016s
+sys	0m0.199s

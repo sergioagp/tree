@@ -1,0 +1,19 @@
+Group,Subgroup,Value,StdDev
+1. check if master key exists,OP-TEE,125599.87,13587.352
+1. check if master key exists,TEEOD,3207.692,85.839961
+1. check if master key exists,TEEOD-hw,3209.9927,83.974584
+2. create master key,OP-TEE,128047.13,15319.284
+2. create master key,TEEOD,138690.42,40.283849
+2. create master key,TEEOD-hw,115980.21,88.173327
+3. mnemonic to master key,OP-TEE,126685.2,2939.6319
+3. mnemonic to master key,TEEOD,138664.93,91.461163
+3. mnemonic to master key,TEEOD-hw,104324.67,86.441376
+4. delete master key,OP-TEE,119961.74,12833.222
+4. delete master key,TEEOD,3330.382,94.108348
+4. delete master key,TEEOD-hw,3343.3392,79.499857
+5. sign transaction,OP-TEE,124427.1,10609.928
+5. sign transaction,TEEOD,178756.02,109.43515
+5. sign transaction,TEEOD-hw,105371.72,93.07792
+6. get address,OP-TEE,119887.64,12707.123
+6. get address,TEEOD,18268.285,91.36658
+6. get address,TEEOD-hw,18590.245,85.448664
